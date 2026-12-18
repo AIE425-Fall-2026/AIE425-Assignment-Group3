@@ -1,0 +1,24 @@
+{
+  "raw_cosine": {
+    "beta": 20,
+    "k": 40,
+    "val_mae": 0.7611236367328486,
+    "val_rmse": 0.9650818491900035,
+    "val_coverage": 1.0
+  },
+  "mean_cosine": {
+    "beta": 40,
+    "k": 40,
+    "val_mae": 0.7041892940897285,
+    "val_rmse": 0.901211079081258,
+    "val_coverage": 0.9998750468574285
+  },
+  "pearson": {
+    "beta": 40,
+    "k": 40,
+    "val_mae": 0.714174044022413,
+    "val_rmse": 0.8978739784706342,
+    "val_coverage": 1.0
+  },
+  "best_method_on_validation": "mean_cosine"
+}
