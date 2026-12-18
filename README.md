@@ -1,7 +1,7 @@
 <!-- AIE425 Assignment 1: integrated repository, Tracks A-D -->
 # AIE425 Assignment 1: Neighborhood and Clustering-Based Collaborative Filtering
 
-**Dataset:** MovieLens 1M (6,040 users, 3,706 rated items, 1,000,209 ratings). The shared data files and all split/results files are under `dataset/` and `results/`. The MovieLens terms do not allow redistribution, so `dataset/ratings.dat` is excluded from the public GitHub repository (see `.gitignore`): download MovieLens 1M from https://grouplens.org/datasets/movielens/1m/ and copy `ratings.dat` (and `movies.dat`, `users.dat`) into `dataset/` before running `utils/prepare_data.py`. The split and results files under `results/` are included.
+**Dataset:** MovieLens 1M (6,040 users, 3,706 rated items, 1,000,209 ratings). 
 
 **Environment:** Python 3.10+, Visual Studio Code, `pip install -r requirements.txt`. Run commands from this repository root. The shared random seed is 425.
 
