@@ -1,0 +1,15 @@
+{
+  "method": "mean_cosine",
+  "beta": 40,
+  "k": 40,
+  "chosen_K": 5,
+  "relaxation": [
+    2,
+    5
+  ],
+  "repeats": 5,
+  "targets": 30,
+  "pairs": 300,
+  "seed": 425,
+  "seconds_per_comparison_global": 5.178862946372204e-06
+}

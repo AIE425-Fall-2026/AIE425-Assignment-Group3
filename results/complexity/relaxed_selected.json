@@ -1,0 +1,6 @@
+{
+  "relaxed_clusters": 2,
+  "relaxed_added": 5,
+  "K": 5,
+  "rule": "lowest validation common-pair MAE; ties within 0.002 go to the fewest comparisons"
+}

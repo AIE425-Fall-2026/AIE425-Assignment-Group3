@@ -1,0 +1,52 @@
+{
+  "rows_raw": 1000209,
+  "duplicates_removed": 0,
+  "invalid_removed": 0,
+  "rows_clean": 1000209,
+  "seed": 425,
+  "users": 6040,
+  "items": 3706,
+  "ratings": 1000209,
+  "max_user_id": 6040,
+  "max_item_id": 3952,
+  "density_percent": 4.468362562231285,
+  "sparsity_percent": 95.53163743776871,
+  "global_mean_rating": 3.581564453029317,
+  "rating_counts": {
+    "1": 56174,
+    "2": 107557,
+    "3": 261197,
+    "4": 348971,
+    "5": 226310
+  },
+  "test_rows_moved_back": 34,
+  "val_rows_moved_back": 39,
+  "n_train": 800201,
+  "n_test": 200008,
+  "n_train_sub": 640200,
+  "n_val": 160001,
+  "pct_train": 80.0033792937276,
+  "pct_test": 19.996620706272388,
+  "pct_train_sub": 64.00662261587328,
+  "pct_val": 15.996756677854329,
+  "eligible_users": 4380,
+  "tertile_n_train_ranges": {
+    "low": [
+      20,
+      79
+    ],
+    "medium": [
+      79,
+      171
+    ],
+    "high": [
+      171,
+      1872
+    ]
+  },
+  "n_target_users": 30,
+  "n_target_pairs": 300,
+  "n_validation_users": 300,
+  "n_val_eval_pairs": 8003,
+  "n_extended_pairs": 2723
+}
