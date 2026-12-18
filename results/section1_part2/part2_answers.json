@@ -1,0 +1,137 @@
+{
+  "overlap": {
+    "eligible_pairs": 173138,
+    "pairs_n_co_1": 12259,
+    "pairs_n_co_2_to_5": 44376,
+    "pairs_n_co_ge30": 30148,
+    "pairs_n_co_ge50": 13241,
+    "share_n_co_le5_percent": 32.71090113088981,
+    "n_co_percentiles": {
+      "p50": 10.0,
+      "p75": 22.0,
+      "p90": 42.0,
+      "p99": 117.0
+    },
+    "mean_n_co": 17.885137866903857,
+    "max_n_co": 447,
+    "defined_cosine_pairs": 160879,
+    "min_co_rated_for_similarity": 2
+  },
+  "cosine_vs_jaccard": {
+    "spearman": -0.2178105444833953,
+    "pearson": -0.06854884172263245,
+    "cosine_cut_top10pct": 0.9907832134966703,
+    "jaccard_cut_top10pct": 0.11261261261261261,
+    "n_high_cosine": 16107,
+    "n_high_jaccard": 16089,
+    "n_both": 25,
+    "share_of_high_cosine_also_high_jaccard": 0.0015521201961879929,
+    "expected_share_if_independent": 0.1,
+    "cosine_ge_0.99_and_jaccard_le_0.02": 6319,
+    "cosine_ge_0.99_total": 16818,
+    "high_agreement_low_overlap_cases": 628,
+    "high_agreement_definition": "n_co >= 5, RMSD on co-rated items <= 0.5, Jaccard <= 0.05"
+  },
+  "q14": {
+    "constructed": {
+      "co_rated_ratings_u": [
+        4.0,
+        2.0
+      ],
+      "co_rated_ratings_v": [
+        4.0,
+        2.0
+      ],
+      "n_items_u": 50,
+      "n_items_v": 50,
+      "co_rated": 2,
+      "cosine": 1.0,
+      "jaccard": 0.02040816326530612
+    },
+    "data_pairs_cosine_1_jaccard_le_0.05": 3348,
+    "data_pairs_cosine_1": 3438,
+    "selected_low_overlap_pairs": [
+      {
+        "target": 8,
+        "candidate": 71,
+        "n_co": 2,
+        "cosine": 1.0,
+        "jaccard": 0.014184397163120567
+      },
+      {
+        "target": 372,
+        "candidate": 124,
+        "n_co": 2,
+        "cosine": 1.0,
+        "jaccard": 0.013071895424836602
+      },
+      {
+        "target": 482,
+        "candidate": 2867,
+        "n_co": 2,
+        "cosine": 0.9999999999999998,
+        "jaccard": 0.0029895366218236174
+      },
+      {
+        "target": 1026,
+        "candidate": 11,
+        "n_co": 2,
+        "cosine": 1.0,
+        "jaccard": 0.015151515151515152
+      },
+      {
+        "target": 1199,
+        "candidate": 599,
+        "n_co": 2,
+        "cosine": 0.9999999999999999,
+        "jaccard": 0.012422360248447204
+      }
+    ]
+  },
+  "q15": {
+    "targets_included": 25,
+    "targets_total": 30,
+    "mean_mae_low_overlap": 0.8991494616494616,
+    "mean_mae_high_overlap": 0.820513654881938,
+    "targets_where_high_overlap_better": 16,
+    "mean_cosine_low_overlap": 0.9998511350780015,
+    "mean_cosine_high_overlap": 0.9820700607569575
+  },
+  "q16": {
+    "constructed": {
+      "before": {
+        "u": [
+          5.0,
+          4.0
+        ],
+        "v": [
+          5.0,
+          4.0
+        ],
+        "cosine": 1.0
+      },
+      "after_adding_item_3": {
+        "u": [
+          5.0,
+          4.0,
+          5.0
+        ],
+        "v": [
+          5.0,
+          4.0,
+          1.0
+        ],
+        "cosine": 0.8736977528572243
+      }
+    },
+    "spearman_n_co_vs_cosine": -0.3080334920281277,
+    "real_pair": {
+      "target": 1507,
+      "candidate": 1880,
+      "cosine_at_n2": 0.9872411207126471,
+      "cosine_at_full_overlap": 0.9889961571707643,
+      "steps_where_cosine_decreased": 11,
+      "steps_total": 49
+    }
+  }
+}

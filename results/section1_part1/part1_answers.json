@@ -1,0 +1,265 @@
+{
+  "users": 6040,
+  "items": 3706,
+  "ratings": 1000209,
+  "global_mean": 3.581564453029317,
+  "global_std": 1.1171012869389083,
+  "user_count_stats": {
+    "count": 6040.0,
+    "mean": 165.5975165562914,
+    "std": 192.74702906977777,
+    "min": 20.0,
+    "25%": 44.0,
+    "50%": 96.0,
+    "75%": 208.0,
+    "max": 2314.0
+  },
+  "item_count_stats": {
+    "count": 3706.0,
+    "mean": 269.88909875876953,
+    "std": 384.0478375720256,
+    "min": 1.0,
+    "25%": 33.0,
+    "50%": 123.5,
+    "75%": 350.0,
+    "max": 3428.0
+  },
+  "items_with_fewer_than_20_ratings_pct": 17.889908256880734,
+  "density_percent": 4.468362562231285,
+  "sparsity_percent": 95.53163743776871,
+  "density_plus_sparsity": 100.0,
+  "possible_ratings": 22384240,
+  "shape": {
+    "mode": 4,
+    "skewness": -0.5536090572523491,
+    "share_4_5_percent": 57.516079139459855,
+    "share_1_2_percent": 16.369678737143936,
+    "share_5_percent": 22.62627110933815,
+    "share_4_percent": 34.889808030121706,
+    "share_3_percent": 26.11424212339621,
+    "is_j_shaped": false,
+    "is_u_shaped": false,
+    "verdict": "unimodal, left-skewed (mode 4), neither J- nor U-shaped"
+  },
+  "top10pct": {
+    "n_items": 371,
+    "share_of_ratings_percent": 44.45410909119994,
+    "min_ratings_in_top": 730,
+    "bottom50pct_items_share_percent": 7.630405245303732,
+    "top_5_titles": [
+      "American Beauty (1999)",
+      "Star Wars: Episode IV - A New Hope (1977)",
+      "Star Wars: Episode V - The Empire Strikes Back (1980)",
+      "Star Wars: Episode VI - Return of the Jedi (1983)",
+      "Jurassic Park (1993)"
+    ]
+  },
+  "categories": {
+    "criterion": "strict if mean < 3.4879; generous if mean > 3.9175; else moderate (mean of user means 3.7027 +/- 0.5 x sd 0.4296)",
+    "lower_cut": 3.4879116089661517,
+    "upper_cut": 3.917498125033296,
+    "mean_of_user_means": 3.702704866999724,
+    "sd_of_user_means": 0.4295865160671443,
+    "table": [
+      {
+        "category": "strict",
+        "users": 1691,
+        "mean_of_user_means": 3.1727,
+        "mean_ratings_per_user": 228.3134,
+        "median_ratings_per_user": 137.0,
+        "total_ratings": 386078,
+        "user_percent": 27.9967,
+        "rating_activity_share_percent": 38.5997
+      },
+      {
+        "category": "moderate",
+        "users": 2395,
+        "mean_of_user_means": 3.7097,
+        "mean_ratings_per_user": 163.367,
+        "median_ratings_per_user": 99.0,
+        "total_ratings": 391264,
+        "user_percent": 39.6523,
+        "rating_activity_share_percent": 39.1182
+      },
+      {
+        "category": "generous",
+        "users": 1954,
+        "mean_of_user_means": 4.1527,
+        "mean_ratings_per_user": 114.0568,
+        "median_ratings_per_user": 71.0,
+        "total_ratings": 222867,
+        "user_percent": 32.351,
+        "rating_activity_share_percent": 22.282
+      }
+    ]
+  },
+  "activity_vs_mean": {
+    "pearson_n_vs_mean": -0.24229279145074165,
+    "pearson_ci95": [
+      -0.2658884974278523,
+      -0.2184069379656626
+    ],
+    "spearman_n_vs_mean": -0.2093185682133562,
+    "spearman_ci95": [
+      -0.2333073933224071,
+      -0.1850751193777324
+    ],
+    "pearson_log_n_vs_mean": -0.21747822279715825,
+    "slope_mean_per_log10_n": -0.21721884143996426,
+    "lowest_quintile_mean": 3.77566958418115,
+    "highest_quintile_mean": 3.517534695779678
+  },
+  "task8": {
+    "min_pairwise_TV_distance": 0.43604004449388206,
+    "users": [
+      {
+        "user_id": 4870.0,
+        "n_ratings": 116,
+        "mean_rating": 3.689655172413793,
+        "std_rating": 0.6748408893372733,
+        "pct_1_star": 2.586206896551724,
+        "pct_2_star": 2.586206896551724,
+        "pct_3_star": 19.82758620689655,
+        "pct_4_star": 73.27586206896551,
+        "pct_5_star": 1.7241379310344827
+      },
+      {
+        "user_id": 1333.0,
+        "n_ratings": 557,
+        "mean_rating": 3.6965888689407542,
+        "std_rating": 1.432956240993218,
+        "pct_1_star": 11.131059245960502,
+        "pct_2_star": 14.183123877917414,
+        "pct_3_star": 13.10592459605027,
+        "pct_4_star": 17.0556552962298,
+        "pct_5_star": 44.52423698384201
+      },
+      {
+        "user_id": 4296.0,
+        "n_ratings": 62,
+        "mean_rating": 3.693548387096774,
+        "std_rating": 0.853620556283822,
+        "pct_1_star": 0.0,
+        "pct_2_star": 4.838709677419355,
+        "pct_3_star": 41.935483870967744,
+        "pct_4_star": 32.25806451612903,
+        "pct_5_star": 20.967741935483872
+      }
+    ],
+    "pairs": [
+      {
+        "user_a": 4870.0,
+        "user_b": 1333.0,
+        "histogram_TV_distance": 0.62941868383582,
+        "n_co_rated": 54,
+        "raw_cosine": 0.9732714829329974,
+        "mean_centered_cosine": 0.2630191293748647,
+        "pearson": -0.05214349754875679
+      },
+      {
+        "user_a": 4870.0,
+        "user_b": 4296.0,
+        "histogram_TV_distance": 0.43604004449388206,
+        "n_co_rated": 4,
+        "raw_cosine": 0.9749134953100606,
+        "mean_centered_cosine": 0.49443397718091786,
+        "pearson": 0.5222329678670935
+      },
+      {
+        "user_a": 1333.0,
+        "user_b": 4296.0,
+        "histogram_TV_distance": 0.440319684948167,
+        "n_co_rated": 14,
+        "raw_cosine": 0.9448622788061726,
+        "mean_centered_cosine": 0.15990700835315166,
+        "pearson": 0.09741851609018501
+      }
+    ]
+  },
+  "q11": {
+    "sampled_users": 300,
+    "pairs_with_10_or_more_corated": 925383,
+    "mean_pearson": 0.1503574550151825,
+    "share_negative": 0.25263593560720266,
+    "share_abs_below_0.2": 0.47600507033304046,
+    "share_above_0.5": 0.07385374488184893,
+    "users_whose_modal_rating_is": {
+      "1": 1.804635761589404,
+      "2": 1.3245033112582782,
+      "3": 18.543046357615893,
+      "4": 52.89735099337748,
+      "5": 25.43046357615894
+    },
+    "share_users_with_5star_pct_above_global_5star_pct": 0.5630794701986755,
+    "user_mean_5th_95th_percentile": [
+      2.952372418501451,
+      4.346184863523573
+    ],
+    "user_std_mean": 1.0023802765527738
+  },
+  "q12_toy": {
+    "A": [
+      5,
+      4,
+      2,
+      1
+    ],
+    "B": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "mean_A": 3.0,
+    "mean_B": 3.0,
+    "raw_cosine": 0.5652173913043478,
+    "mean_centered_cosine": -0.9999999999999998,
+    "pearson": -0.9999999999999998
+  },
+  "q12_real": {
+    "user_a": 415,
+    "user_b": 3268,
+    "mean_a": 3.874538745387454,
+    "mean_b": 3.8656716417910446,
+    "n_co_rated": 30,
+    "raw_cosine": 0.9367035772854218,
+    "mean_centered_cosine": -0.6617878924673966,
+    "pearson": -0.6674912392349777
+  },
+  "q13": {
+    "within_item_variance": 0.9535959060828643,
+    "between_item_variance": 0.3531658825299275,
+    "prior_strength_C": 2.7001359793072766,
+    "global_item_mean": 3.2388921779108912,
+    "items_with_mean_5_and_at_most_3_ratings": 10,
+    "items_with_mean_5_and_exactly_2_ratings": 1,
+    "ci_two_users_5.0": [
+      3.6466090674147527,
+      5.0
+    ],
+    "shrunk_two_users_5.0": 3.988278080719885,
+    "example_big_item": {
+      "title": "Some Like It Hot (1959)",
+      "n": 832,
+      "mean": 4.300480769230769,
+      "ci95": [
+        4.234125319473349,
+        4.3668362189881895
+      ],
+      "shrunk": 4.297046681434339
+    },
+    "holdout_items_train_n_le3_mean5": {
+      "n_test_ratings": 3,
+      "mean_test_rating": 4.0
+    },
+    "holdout_items_train_n_le5_mean_ge4.5": {
+      "n_test_ratings": 9,
+      "mean_test_rating": 4.111111111111111
+    },
+    "holdout_items_train_n_ge500_mean_4.2_4.4": {
+      "n_test_ratings": 13449,
+      "mean_test_rating": 4.286712766748457
+    },
+    "n_items_train_n_le5_mean_ge4.5": 21
+  }
+}
