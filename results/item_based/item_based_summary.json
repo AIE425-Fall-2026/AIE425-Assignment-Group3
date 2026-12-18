@@ -1,0 +1,108 @@
+{
+  "dataset": "MovieLens 1M",
+  "seed": 425,
+  "validation_pairs": 596,
+  "validation_sampling": {
+    "source_validation_pairs": 8003,
+    "sampled_validation_pairs": 596,
+    "source_validation_users": 300,
+    "sampled_validation_users": 300,
+    "max_pairs_per_user": 2,
+    "seed": 425,
+    "source_unique_items": 2149,
+    "sample_unique_items": 469,
+    "rating_share_source": {
+      "1": 0.0549793827314757,
+      "2": 0.10920904660752218,
+      "3": 0.27052355366737474,
+      "4": 0.35461701861801825,
+      "5": 0.21067099837560915
+    },
+    "rating_share_sample": {
+      "1": 0.06040268456375839,
+      "2": 0.08389261744966443,
+      "3": 0.24664429530201343,
+      "4": 0.3523489932885906,
+      "5": 0.25671140939597314
+    }
+  },
+  "validation_user_baseline": {
+    "method": "mean_cosine",
+    "mae": 0.753378597649758,
+    "rmse": 0.9755683306195971,
+    "n_evaluated": 596,
+    "n_predicted": 596,
+    "n_requested": 596,
+    "coverage": 1.0
+  },
+  "validation_target_items": 469,
+  "selected_config": {
+    "similarity": "adjusted_cosine",
+    "beta": 40,
+    "k": 10,
+    "val_mae": 0.7322796760882075,
+    "val_rmse": 0.946007369847474,
+    "val_coverage": 1.0,
+    "selection_rule": "lowest validation MAE among configurations within 2 percentage points of the validation coverage of the best user-based method",
+    "coverage_floor": 0.98,
+    "fallback_used": false
+  },
+  "validation_computation": {
+    "similarity_seconds": 5.978366300030757,
+    "prediction_seconds": 0.18060919998424652,
+    "pairwise_candidate_comparisons": 1737645,
+    "defined_similarities": 1402894
+  },
+  "test_evaluation": {
+    "requested_pairs": 300,
+    "unique_target_items": 260,
+    "similarity_seconds": 5.436732199996186,
+    "prediction_seconds": 0.05268119999709597,
+    "online_seconds": 5.489413399993282,
+    "candidate_item_comparisons": 963300,
+    "defined_similarity_scores": 824587,
+    "mean_comparisons_per_requested_pair": 3211.0,
+    "metrics": {
+      "mae": 0.7201915175136233,
+      "rmse": 0.9212442672177095,
+      "n_evaluated": 299,
+      "n_predicted": 299,
+      "n_requested": 300,
+      "coverage": 0.9966666666666667
+    },
+    "best_user_based_method": "mean_cosine",
+    "best_user_based_metrics": {
+      "mae": 0.7184272576873724,
+      "rmse": 0.9262333554372871,
+      "coverage": 1.0,
+      "n_predicted": 300,
+      "n_requested": 300,
+      "common_mae": 0.7175520036825536,
+      "common_rmse": 0.9260478424021706,
+      "n_common": 299
+    }
+  },
+  "target_item_sample": {
+    "frequent_count": 10,
+    "infrequent_count": 10,
+    "frequent_train_count_range": [
+      484,
+      2240
+    ],
+    "infrequent_train_count_range": [
+      2,
+      8
+    ]
+  },
+  "top10_stability": {
+    "mean_jaccard": 0.17288899610881034,
+    "mean_replaced_share": 0.7950000000000002,
+    "items_with_any_raw_neighbor": 20
+  },
+  "limitations": [
+    "The official test evaluation uses the same 300 user-item pairs as the other group tracks; it is useful for controlled comparison but small.",
+    "Only 20 items are used for the detailed top-10 neighbor-list audit; prediction evaluation covers the fixed 300-pair test set.",
+    "A single random seed and one train/validation/test split are used, as specified by the shared group protocol.",
+    "Item-based CF is less personalized than user-based CF and can be weak for items with few common raters."
+  ]
+}

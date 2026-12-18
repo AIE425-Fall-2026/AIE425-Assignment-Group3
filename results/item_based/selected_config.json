@@ -1,0 +1,11 @@
+{
+  "similarity": "adjusted_cosine",
+  "beta": 40,
+  "k": 10,
+  "val_mae": 0.7322796760882075,
+  "val_rmse": 0.946007369847474,
+  "val_coverage": 1.0,
+  "selection_rule": "lowest validation MAE among configurations within 2 percentage points of the validation coverage of the best user-based method",
+  "coverage_floor": 0.98,
+  "fallback_used": false
+}

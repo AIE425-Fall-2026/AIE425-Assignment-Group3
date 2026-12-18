@@ -1,0 +1,24 @@
+{
+  "source_validation_pairs": 8003,
+  "sampled_validation_pairs": 596,
+  "source_validation_users": 300,
+  "sampled_validation_users": 300,
+  "max_pairs_per_user": 2,
+  "seed": 425,
+  "source_unique_items": 2149,
+  "sample_unique_items": 469,
+  "rating_share_source": {
+    "1": 0.0549793827314757,
+    "2": 0.10920904660752218,
+    "3": 0.27052355366737474,
+    "4": 0.35461701861801825,
+    "5": 0.21067099837560915
+  },
+  "rating_share_sample": {
+    "1": 0.06040268456375839,
+    "2": 0.08389261744966443,
+    "3": 0.24664429530201343,
+    "4": 0.3523489932885906,
+    "5": 0.25671140939597314
+  }
+}

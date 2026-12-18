@@ -1,0 +1,21 @@
+item_id,popularity_group,train_ratings,title
+344,frequent,484,Ace Ventura: Pet Detective (1994)
+3386,frequent,515,JFK (1991)
+2641,frequent,556,Superman II (1980)
+3033,frequent,605,Spaceballs (1987)
+3081,frequent,658,Sleepy Hollow (1999)
+1376,frequent,718,Star Trek IV: The Voyage Home (1986)
+3421,frequent,804,Animal House (1978)
+2706,frequent,915,American Pie (1999)
+1193,frequent,1128,One Flew Over the Cuckoo's Nest (1975)
+2858,frequent,2240,American Beauty (1999)
+136,infrequent,2,From the Journals of Jean Seberg (1995)
+698,infrequent,2,Delta of Venus (1994)
+90,infrequent,3,"Journey of August King, The (1995)"
+2127,infrequent,3,"First Love, Last Rites (1997)"
+1174,infrequent,4,Grosse Fatigue (1994)
+3056,infrequent,4,Oxygen (1999)
+1849,infrequent,5,Prince Valiant (1997)
+2773,infrequent,6,Alice and Martin (Alice et Martin) (1998)
+2304,infrequent,7,Love Is the Devil (1998)
+1501,infrequent,8,Keys to Tulsa (1997)

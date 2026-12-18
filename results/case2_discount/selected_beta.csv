@@ -1,0 +1,4 @@
+method,best_beta,val_mae,val_coverage,no_discount_val_coverage,n_admissible
+raw_cosine,20,0.7804872542798839,1.0,1.0,5
+mean_cosine,40,0.7184826605597493,0.9998750468574285,0.9998750468574285,5
+pearson,40,0.722813734250628,1.0,1.0,5

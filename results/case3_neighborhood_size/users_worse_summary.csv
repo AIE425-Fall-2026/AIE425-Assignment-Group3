@@ -1,0 +1,4 @@
+method,users,worse,monotonically_worse
+mean_cosine,30,9,3
+pearson,30,14,6
+raw_cosine,30,12,4

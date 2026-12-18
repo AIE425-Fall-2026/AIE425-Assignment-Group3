@@ -1,0 +1,9 @@
+{
+  "method": "mean_cosine",
+  "mae": 0.753378597649758,
+  "rmse": 0.9755683306195971,
+  "n_evaluated": 596,
+  "n_predicted": 596,
+  "n_requested": 596,
+  "coverage": 1.0
+}

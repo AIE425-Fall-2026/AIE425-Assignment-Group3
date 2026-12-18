@@ -1,0 +1,33 @@
+{
+  "q27_constructed": {
+    "beta": 20,
+    "A_sim": 0.6,
+    "A_n_co": 30,
+    "B_sim": 0.9,
+    "B_n_co": 4,
+    "A_ds": 0.6,
+    "B_ds": 0.18
+  },
+  "q24_constructed": {
+    "sim": -0.8,
+    "n_co": 5,
+    "beta": 20,
+    "ds": -0.2
+  },
+  "betas_tested": [
+    5,
+    10,
+    20,
+    40
+  ],
+  "betas_removed": [],
+  "meaningful_rule": [
+    0.05,
+    0.95
+  ],
+  "coverage_slack": 0.02,
+  "variant_thresholds": [
+    0.1,
+    0.3
+  ]
+}

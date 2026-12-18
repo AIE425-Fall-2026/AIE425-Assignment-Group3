@@ -1,0 +1,4 @@
+method,defined,negative,share_negative,zero,undefined_with_n_co_ge2
+raw_cosine,160879,0,0.0,0,30
+mean_cosine,160763,46049,0.2864402878771857,156,146
+pearson,147544,44447,0.301245730087296,5325,13365

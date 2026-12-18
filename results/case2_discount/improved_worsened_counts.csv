@@ -1,0 +1,4 @@
+method,beta,pairs,improved,worsened,unchanged
+raw_cosine,20,300,160,139,1
+mean_cosine,40,300,159,136,5
+pearson,40,299,177,121,1

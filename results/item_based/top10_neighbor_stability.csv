@@ -1,0 +1,21 @@
+target_item_id,target_title,popularity_group,target_train_ratings,raw_top10_count,discounted_top10_count,top10_jaccard,replaced_share,candidate_pairs_with_overlap,defined_similarities
+344,Ace Ventura: Pet Detective (1994),frequent,484,10,10,0.0,1.0,3532,3320
+3386,JFK (1991),frequent,515,10,10,0.0,1.0,3497,3326
+2641,Superman II (1980),frequent,556,10,10,0.0,1.0,3496,3338
+3033,Spaceballs (1987),frequent,605,10,10,0.0,1.0,3509,3328
+3081,Sleepy Hollow (1999),frequent,658,10,10,0.0,1.0,3486,3322
+1376,Star Trek IV: The Voyage Home (1986),frequent,718,10,10,0.0,1.0,3465,3290
+3421,Animal House (1978),frequent,804,10,10,0.0,1.0,3553,3388
+2706,American Pie (1999),frequent,915,10,10,0.0,1.0,3498,3300
+1193,One Flew Over the Cuckoo's Nest (1975),frequent,1128,10,10,0.0,1.0,3585,3419
+2858,American Beauty (1999),frequent,2240,10,10,0.0,1.0,3559,3433
+136,From the Journals of Jean Seberg (1995),infrequent,2,10,10,0.17647058823529413,0.7,1550,649
+698,Delta of Venus (1994),infrequent,2,10,10,1.0,0.0,1146,34
+90,"Journey of August King, The (1995)",infrequent,3,10,10,0.8181818181818182,0.09999999999999998,1504,433
+2127,"First Love, Last Rites (1997)",infrequent,3,10,10,0.05263157894736842,0.9,942,319
+1174,Grosse Fatigue (1994),infrequent,4,10,10,0.8181818181818182,0.09999999999999998,512,87
+3056,Oxygen (1999),infrequent,4,10,10,0.1111111111111111,0.8,1913,953
+1849,Prince Valiant (1997),infrequent,5,10,10,0.0,1.0,1665,692
+2773,Alice and Martin (Alice et Martin) (1998),infrequent,6,10,10,0.05263157894736842,0.9,1552,529
+2304,Love Is the Devil (1998),infrequent,7,10,10,0.42857142857142855,0.4,2147,755
+1501,Keys to Tulsa (1997),infrequent,8,10,10,0.0,1.0,2722,1802

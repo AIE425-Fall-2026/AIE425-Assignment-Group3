@@ -1,0 +1,401 @@
+target_item_id,target_title,popularity_group,target_train_ratings,list_type,rank,neighbor_item_id,neighbor_title,neighbor_train_ratings,common_raters,adjusted_cosine,discounted_similarity
+344,Ace Ventura: Pet Detective (1994),frequent,484,without_discount,1,2865,Sugar Town (1999),18,4,1.0,1.0
+344,Ace Ventura: Pet Detective (1994),frequent,484,without_discount,2,863,Celestial Clockwork (1994),10,2,1.0,1.0
+344,Ace Ventura: Pet Detective (1994),frequent,484,without_discount,3,864,"Wife, The (1995)",8,2,1.0,1.0
+344,Ace Ventura: Pet Detective (1994),frequent,484,without_discount,4,1718,Stranger in the House (1997),6,2,1.0,1.0
+344,Ace Ventura: Pet Detective (1994),frequent,484,without_discount,5,3474,Retroactive (1997),10,2,1.0,1.0
+344,Ace Ventura: Pet Detective (1994),frequent,484,without_discount,6,3540,Passion of Mind (1999),19,2,1.0,1.0
+344,Ace Ventura: Pet Detective (1994),frequent,484,without_discount,7,1796,In God's Hands (1998),5,2,0.999440498136353,0.999440498136353
+344,Ace Ventura: Pet Detective (1994),frequent,484,without_discount,8,2244,"Allnighter, The (1987)",7,4,0.9783664475197075,0.9783664475197075
+344,Ace Ventura: Pet Detective (1994),frequent,484,without_discount,9,2685,"Red Dwarf, The (Le Nain rouge) (1998)",3,2,0.9730805842907905,0.9730805842907905
+344,Ace Ventura: Pet Detective (1994),frequent,484,without_discount,10,958,Lady of Burlesque (1943),11,2,0.9712393222980894,0.9712393222980894
+344,Ace Ventura: Pet Detective (1994),frequent,484,with_selected_discount,1,231,Dumb & Dumber (1994),535,280,0.5741577380525587,0.5741577380525587
+344,Ace Ventura: Pet Detective (1994),frequent,484,with_selected_discount,2,19,Ace Ventura: When Nature Calls (1995),306,211,0.4947172539451569,0.49471725394515687
+344,Ace Ventura: Pet Detective (1994),frequent,484,with_selected_discount,3,1027,Robin Hood: Prince of Thieves (1991),267,109,0.4639197110432303,0.4639197110432304
+344,Ace Ventura: Pet Detective (1994),frequent,484,with_selected_discount,4,3682,Magnum Force (1973),160,41,0.4472966077648292,0.44729660776482916
+344,Ace Ventura: Pet Detective (1994),frequent,484,with_selected_discount,5,1646,Rocket Man (1997),75,41,0.4437889259098187,0.4437889259098188
+344,Ace Ventura: Pet Detective (1994),frequent,484,with_selected_discount,6,1703,For Richer or Poorer (1997),51,29,0.5996652923663929,0.4347573369656349
+344,Ace Ventura: Pet Detective (1994),frequent,484,with_selected_discount,7,46,How to Make an American Quilt (1995),140,43,0.42631131203912853,0.42631131203912853
+344,Ace Ventura: Pet Detective (1994),frequent,484,with_selected_discount,8,333,Tommy Boy (1995),329,180,0.42233596949027663,0.4223359694902767
+344,Ace Ventura: Pet Detective (1994),frequent,484,with_selected_discount,9,3436,Dying Young (1991),106,45,0.39847362760621347,0.39847362760621347
+344,Ace Ventura: Pet Detective (1994),frequent,484,with_selected_discount,10,104,Happy Gilmore (1996),543,221,0.3834780441017469,0.3834780441017469
+3386,JFK (1991),frequent,515,without_discount,1,3495,Roadside Prophets (1992),8,3,0.9999999999999999,0.9999999999999999
+3386,JFK (1991),frequent,515,without_discount,2,3443,Born American (1986),4,2,1.0,1.0
+3386,JFK (1991),frequent,515,without_discount,3,573,"Ciao, Professore! (Io speriamo che me la cavo ) (1993)",17,3,0.9902539792460171,0.9902539792460171
+3386,JFK (1991),frequent,515,without_discount,4,3335,Jail Bait (1954),10,2,0.9895990458882158,0.9895990458882158
+3386,JFK (1991),frequent,515,without_discount,5,2569,Among Giants (1998),6,2,0.9763039609092187,0.9763039609092187
+3386,JFK (1991),frequent,515,without_discount,6,1153,Raw Deal (1948),12,2,0.9759397665046945,0.9759397665046945
+3386,JFK (1991),frequent,515,without_discount,7,3121,"Hitch-Hiker, The (1953)",14,2,0.9759397665046945,0.9759397665046945
+3386,JFK (1991),frequent,515,without_discount,8,1149,JLG/JLG - autoportrait de décembre (1994),4,2,0.9650191244082735,0.9650191244082735
+3386,JFK (1991),frequent,515,without_discount,9,2811,With Friends Like These... (1998),2,2,0.9609076988696592,0.9609076988696592
+3386,JFK (1991),frequent,515,without_discount,10,2512,"Ballad of Narayama, The (Narayama Bushiko) (1982)",11,2,0.9570028480466348,0.9570028480466348
+3386,JFK (1991),frequent,515,with_selected_discount,1,1758,Dangerous Beauty (1998),78,34,0.6048469101096778,0.5141198735932262
+3386,JFK (1991),frequent,515,with_selected_discount,2,3783,Croupier (1998),187,45,0.5072649567278652,0.5072649567278652
+3386,JFK (1991),frequent,515,with_selected_discount,3,3801,Anatomy of a Murder (1959),149,38,0.5126462679644331,0.48701395456621144
+3386,JFK (1991),frequent,515,with_selected_discount,4,2442,Hilary and Jackie (1998),124,50,0.45785133253533844,0.45785133253533844
+3386,JFK (1991),frequent,515,with_selected_discount,5,3735,Serpico (1973),382,99,0.45490195566472613,0.45490195566472613
+3386,JFK (1991),frequent,515,with_selected_discount,6,3358,Defending Your Life (1991),359,119,0.45289838179084674,0.45289838179084674
+3386,JFK (1991),frequent,515,with_selected_discount,7,1302,Field of Dreams (1989),596,193,0.4450166065623752,0.4450166065623752
+3386,JFK (1991),frequent,515,with_selected_discount,8,3928,Abbott and Costello Meet Frankenstein (1948),174,32,0.5492589801036937,0.4394071840829549
+3386,JFK (1991),frequent,515,with_selected_discount,9,3135,"Great Santini, The (1979)",156,64,0.43627346996760974,0.43627346996760974
+3386,JFK (1991),frequent,515,with_selected_discount,10,2795,Vacation (1983),465,146,0.4328743134204342,0.4328743134204342
+2641,Superman II (1980),frequent,556,without_discount,1,3402,Turtle Diary (1985),20,6,1.0,1.0
+2641,Superman II (1980),frequent,556,without_discount,2,167,Feast of July (1995),5,3,0.9999999999999999,0.9999999999999999
+2641,Superman II (1980),frequent,556,without_discount,3,287,Nina Takes a Lover (1994),15,3,1.0,1.0
+2641,Superman II (1980),frequent,556,without_discount,4,331,Tom & Viv (1994),18,3,1.0,1.0
+2641,Superman II (1980),frequent,556,without_discount,5,3443,Born American (1986),4,3,1.0,1.0
+2641,Superman II (1980),frequent,556,without_discount,6,84,Last Summer in the Hamptons (1995),17,2,1.0,1.0
+2641,Superman II (1980),frequent,556,without_discount,7,664,Faithful (1996),4,2,1.0,1.0
+2641,Superman II (1980),frequent,556,without_discount,8,749,"Man from Down Under, The (1943)",3,2,1.0,1.0
+2641,Superman II (1980),frequent,556,without_discount,9,1861,Junk Mail (1997),3,2,0.9999999999999999,0.9999999999999999
+2641,Superman II (1980),frequent,556,without_discount,10,1903,Hav Plenty (1997),4,2,1.0,1.0
+2641,Superman II (1980),frequent,556,with_selected_discount,1,3834,Bronco Billy (1980),140,55,0.527637904883674,0.527637904883674
+2641,Superman II (1980),frequent,556,with_selected_discount,2,3557,Jennifer 8 (1992),91,36,0.5275508542299899,0.4747957688069909
+2641,Superman II (1980),frequent,556,with_selected_discount,3,782,"Fan, The (1996)",115,46,0.4593775625404634,0.45937756254046336
+2641,Superman II (1980),frequent,556,with_selected_discount,4,2640,Superman (1978),960,453,0.45258843532822934,0.45258843532822934
+2641,Superman II (1980),frequent,556,with_selected_discount,5,2364,Godzilla (Gojira) (1984),100,69,0.4274893740941328,0.42748937409413285
+2641,Superman II (1980),frequent,556,with_selected_discount,6,1689,"Man Who Knew Too Little, The (1997)",202,71,0.4178567928087201,0.4178567928087201
+2641,Superman II (1980),frequent,556,with_selected_discount,7,3784,"Kid, The (2000)",131,30,0.5525911935949178,0.4144433951961884
+2641,Superman II (1980),frequent,556,with_selected_discount,8,289,Only You (1994),128,42,0.40908626785011276,0.40908626785011276
+2641,Superman II (1980),frequent,556,with_selected_discount,9,2095,"Shaggy D.A., The (1976)",81,47,0.4070603388034442,0.4070603388034442
+2641,Superman II (1980),frequent,556,with_selected_discount,10,3768,Braddock: Missing in Action III (1988),68,36,0.44408267703618826,0.3996744093325694
+3033,Spaceballs (1987),frequent,605,without_discount,1,2837,Bedrooms & Hallways (1998),15,4,1.0,1.0
+3033,Spaceballs (1987),frequent,605,without_discount,2,2441,"Hi-Lo Country, The (1998)",20,3,0.9999999999999998,0.9999999999999998
+3033,Spaceballs (1987),frequent,605,without_discount,3,2481,My Name Is Joe (1998),27,3,1.0,1.0
+3033,Spaceballs (1987),frequent,605,without_discount,4,1486,"Quiet Room, The (1996)",6,2,1.0,1.0
+3033,Spaceballs (1987),frequent,605,without_discount,5,2833,Lucie Aubrac (1997),4,2,1.0,1.0
+3033,Spaceballs (1987),frequent,605,without_discount,6,3215,Voyage of the Damned (1976),9,2,0.9941423000731211,0.9941423000731211
+3033,Spaceballs (1987),frequent,605,without_discount,7,2242,"Grandview, U.S.A. (1984)",4,2,0.9811470559630839,0.9811470559630839
+3033,Spaceballs (1987),frequent,605,without_discount,8,1543,"Designated Mourner, The (1997)",5,2,0.9793057372206406,0.9793057372206406
+3033,Spaceballs (1987),frequent,605,without_discount,9,2814,"Bat, The (1959)",8,3,0.9440692367430312,0.9440692367430312
+3033,Spaceballs (1987),frequent,605,without_discount,10,2631,Frogs for Snakes (1998),3,3,0.9430123930767796,0.9430123930767796
+3033,Spaceballs (1987),frequent,605,with_selected_discount,1,2365,King Kong vs. Godzilla (Kingukongu tai Gojira) (1962),112,47,0.5118699922177139,0.5118699922177139
+3033,Spaceballs (1987),frequent,605,with_selected_discount,2,2792,Airplane II: The Sequel (1982),451,194,0.45835669224395,0.45835669224395004
+3033,Spaceballs (1987),frequent,605,with_selected_discount,3,2255,Young Doctors in Love (1982),60,39,0.4569791653659898,0.4455546862318401
+3033,Spaceballs (1987),frequent,605,with_selected_discount,4,3584,Breathless (1983),106,43,0.4417915454255264,0.44179154542552646
+3033,Spaceballs (1987),frequent,605,with_selected_discount,5,2050,Herbie Goes Bananas (1980),80,50,0.41931549684669994,0.4193154968467
+3033,Spaceballs (1987),frequent,605,with_selected_discount,6,3752,"Me, Myself and Irene (2000)",449,101,0.41298839977747787,0.41298839977747787
+3033,Spaceballs (1987),frequent,605,with_selected_discount,7,2877,Tommy (1975),167,60,0.41175306030467157,0.4117530603046716
+3033,Spaceballs (1987),frequent,605,with_selected_discount,8,3385,Volunteers (1985),115,71,0.4030357763837871,0.4030357763837872
+3033,Spaceballs (1987),frequent,605,with_selected_discount,9,2796,Funny Farm (1988),196,121,0.4025699789749698,0.4025699789749698
+3033,Spaceballs (1987),frequent,605,with_selected_discount,10,2786,Haunted Honeymoon (1986),58,40,0.40160439028905487,0.40160439028905487
+3081,Sleepy Hollow (1999),frequent,658,without_discount,1,2994,"City, The (1998)",9,4,0.9999999999999999,0.9999999999999999
+3081,Sleepy Hollow (1999),frequent,658,without_discount,2,874,Killer: A Journal of Murder (1995),7,3,1.0,1.0
+3081,Sleepy Hollow (1999),frequent,658,without_discount,3,1406,"Cérémonie, La (1995)",20,3,0.9999999999999999,0.9999999999999999
+3081,Sleepy Hollow (1999),frequent,658,without_discount,4,2221,Blackmail (1929),7,3,1.0,1.0
+3081,Sleepy Hollow (1999),frequent,658,without_discount,5,2904,Rain (1932),14,3,0.9999999999999999,0.9999999999999999
+3081,Sleepy Hollow (1999),frequent,658,without_discount,6,167,Feast of July (1995),5,2,1.0,1.0
+3081,Sleepy Hollow (1999),frequent,658,without_discount,7,582,Metisse (Café au Lait) (1993),2,2,1.0,1.0
+3081,Sleepy Hollow (1999),frequent,658,without_discount,8,1181,"Shooter, The (1995)",7,2,1.0,1.0
+3081,Sleepy Hollow (1999),frequent,658,without_discount,9,1436,Falling in Love Again (1980),6,2,1.0,1.0
+3081,Sleepy Hollow (1999),frequent,658,without_discount,10,1561,Wedding Bell Blues (1996),3,2,1.0,1.0
+3081,Sleepy Hollow (1999),frequent,658,with_selected_discount,1,1414,Mother (1996),134,37,0.448689333170986,0.41503763318316206
+3081,Sleepy Hollow (1999),frequent,658,with_selected_discount,2,2782,Pit and the Pendulum (1961),91,37,0.42981713851217446,0.39758085312376135
+3081,Sleepy Hollow (1999),frequent,658,with_selected_discount,3,3928,Abbott and Costello Meet Frankenstein (1948),174,39,0.3889423080962952,0.37921875039388786
+3081,Sleepy Hollow (1999),frequent,658,with_selected_discount,4,2652,"Curse of Frankenstein, The (1957)",44,19,0.7569839709540014,0.35956738620315065
+3081,Sleepy Hollow (1999),frequent,658,with_selected_discount,5,3181,Titus (1999),138,49,0.3565657741310071,0.3565657741310071
+3081,Sleepy Hollow (1999),frequent,658,with_selected_discount,6,2633,"Mummy, The (1932)",131,49,0.3564212196873359,0.3564212196873359
+3081,Sleepy Hollow (1999),frequent,658,with_selected_discount,7,2726,"Killing, The (1956)",106,28,0.49758008797204056,0.3483060615804284
+3081,Sleepy Hollow (1999),frequent,658,with_selected_discount,8,2654,"Wolf Man, The (1941)",108,39,0.3500058548949773,0.3412557085226029
+3081,Sleepy Hollow (1999),frequent,658,with_selected_discount,9,352,Crooklyn (1994),94,30,0.45130026818438773,0.3384752011382908
+3081,Sleepy Hollow (1999),frequent,658,with_selected_discount,10,2310,"Mighty, The (1998)",106,36,0.37335853973115146,0.3360226857580363
+1376,Star Trek IV: The Voyage Home (1986),frequent,718,without_discount,1,2305,Slam (1998),21,3,1.0,1.0
+1376,Star Trek IV: The Voyage Home (1986),frequent,718,without_discount,2,178,Love & Human Remains (1993),16,2,0.9999999999999999,0.9999999999999999
+1376,Star Trek IV: The Voyage Home (1986),frequent,718,without_discount,3,633,Denise Calls Up (1995),16,2,1.0,1.0
+1376,Star Trek IV: The Voyage Home (1986),frequent,718,without_discount,4,664,Faithful (1996),4,2,1.0,1.0
+1376,Star Trek IV: The Voyage Home (1986),frequent,718,without_discount,5,753,"Month by the Lake, A (1995)",26,2,1.0,1.0
+1376,Star Trek IV: The Voyage Home (1986),frequent,718,without_discount,6,939,"Reluctant Debutante, The (1958)",9,2,1.0,1.0
+1376,Star Trek IV: The Voyage Home (1986),frequent,718,without_discount,7,1181,"Shooter, The (1995)",7,2,1.0,1.0
+1376,Star Trek IV: The Voyage Home (1986),frequent,718,without_discount,8,1514,Temptress Moon (Feng Yue) (1996),5,2,1.0,1.0
+1376,Star Trek IV: The Voyage Home (1986),frequent,718,without_discount,9,2242,"Grandview, U.S.A. (1984)",4,2,0.9999999999999998,0.9999999999999998
+1376,Star Trek IV: The Voyage Home (1986),frequent,718,without_discount,10,2304,Love Is the Devil (1998),7,2,1.0,1.0
+1376,Star Trek IV: The Voyage Home (1986),frequent,718,with_selected_discount,1,3296,To Sir with Love (1967),157,41,0.5673164817501753,0.5673164817501753
+1376,Star Trek IV: The Voyage Home (1986),frequent,718,with_selected_discount,2,2077,"Journey of Natty Gann, The (1985)",120,40,0.42716737228127505,0.4271673722812751
+1376,Star Trek IV: The Voyage Home (1986),frequent,718,with_selected_discount,3,1375,Star Trek III: The Search for Spock (1984),725,473,0.4081822274535195,0.4081822274535195
+1376,Star Trek IV: The Voyage Home (1986),frequent,718,with_selected_discount,4,1374,Star Trek: The Wrath of Khan (1982),1177,613,0.40144691743824934,0.40144691743824934
+1376,Star Trek IV: The Voyage Home (1986),frequent,718,with_selected_discount,5,3102,Jagged Edge (1985),200,61,0.4011627728866917,0.40116277288669167
+1376,Star Trek IV: The Voyage Home (1986),frequent,718,with_selected_discount,6,1963,Take the Money and Run (1969),210,60,0.38877436351330674,0.38877436351330674
+1376,Star Trek IV: The Voyage Home (1986),frequent,718,with_selected_discount,7,2390,Little Voice (1998),265,47,0.38532547598733546,0.38532547598733546
+1376,Star Trek IV: The Voyage Home (1986),frequent,718,with_selected_discount,8,1356,Star Trek: First Contact (1996),1033,500,0.3814140764753472,0.3814140764753472
+1376,Star Trek IV: The Voyage Home (1986),frequent,718,with_selected_discount,9,3366,Where Eagles Dare (1969),218,94,0.37706628326500513,0.37706628326500513
+1376,Star Trek IV: The Voyage Home (1986),frequent,718,with_selected_discount,10,1390,My Fellow Americans (1996),103,33,0.4385363181982567,0.3617924625135618
+3421,Animal House (1978),frequent,804,without_discount,1,3640,"King in New York, A (1957)",9,3,0.9999999999999998,0.9999999999999998
+3421,Animal House (1978),frequent,804,without_discount,2,406,Federal Hill (1994),5,2,1.0,1.0
+3421,Animal House (1978),frequent,804,without_discount,3,1138,Dadetown (1995),7,2,1.0,1.0
+3421,Animal House (1978),frequent,804,without_discount,4,2242,"Grandview, U.S.A. (1984)",4,2,0.9999999999999998,0.9999999999999998
+3421,Animal House (1978),frequent,804,without_discount,5,2814,"Bat, The (1959)",8,2,1.0,1.0
+3421,Animal House (1978),frequent,804,without_discount,6,3207,"Snows of Kilimanjaro, The (1952)",5,2,1.0,1.0
+3421,Animal House (1978),frequent,804,without_discount,7,2510,Just the Ticket (1999),2,2,0.9816016476288084,0.9816016476288084
+3421,Animal House (1978),frequent,804,without_discount,8,2494,"Last Days, The (1998)",23,6,0.9433225114015971,0.9433225114015971
+3421,Animal House (1978),frequent,804,without_discount,9,3338,For All Mankind (1989),17,4,0.9300122504512841,0.9300122504512841
+3421,Animal House (1978),frequent,804,without_discount,10,3413,Impact (1949),2,2,0.9094368059028853,0.9094368059028853
+3421,Animal House (1978),frequent,804,with_selected_discount,1,3552,Caddyshack (1980),782,374,0.5923602142191635,0.5923602142191635
+3421,Animal House (1978),frequent,804,with_selected_discount,2,1218,"Killer, The (Die xue shuang xiong) (1989)",190,58,0.5702449749363729,0.5702449749363729
+3421,Animal House (1978),frequent,804,with_selected_discount,3,1050,Looking for Richard (1996),112,36,0.6133420732861677,0.5520078659575509
+3421,Animal House (1978),frequent,804,with_selected_discount,4,1220,"Blues Brothers, The (1980)",1049,439,0.5355751610617852,0.5355751610617852
+3421,Animal House (1978),frequent,804,with_selected_discount,5,1198,Raiders of the Lost Ark (1981),1987,554,0.5036528590577809,0.5036528590577809
+3421,Animal House (1978),frequent,804,with_selected_discount,6,3468,"Hustler, The (1961)",355,135,0.49099178578918234,0.49099178578918234
+3421,Animal House (1978),frequent,804,with_selected_discount,7,3508,"Outlaw Josey Wales, The (1976)",280,123,0.48462962089707856,0.4846296208970785
+3421,Animal House (1978),frequent,804,with_selected_discount,8,3682,Magnum Force (1973),160,81,0.48136242841609045,0.48136242841609045
+3421,Animal House (1978),frequent,804,with_selected_discount,9,1262,"Great Escape, The (1963)",557,227,0.4795161730173427,0.4795161730173427
+3421,Animal House (1978),frequent,804,with_selected_discount,10,2795,Vacation (1983),465,249,0.47785819358445336,0.47785819358445336
+2706,American Pie (1999),frequent,915,without_discount,1,3367,"Devil's Brigade, The (1968)",32,5,1.0,1.0
+2706,American Pie (1999),frequent,915,without_discount,2,3832,"Black Sabbath (Tre Volti Della Paura, I) (1963)",11,4,1.0,1.0
+2706,American Pie (1999),frequent,915,without_discount,3,1144,"Line King: Al Hirschfeld, The (1996)",14,3,0.9999999999999998,0.9999999999999998
+2706,American Pie (1999),frequent,915,without_discount,4,1657,Wonderland (1997),16,3,1.0,1.0
+2706,American Pie (1999),frequent,915,without_discount,5,1364,Zero Kelvin (Kjærlighetens kjøtere) (1995),2,2,1.0,1.0
+2706,American Pie (1999),frequent,915,without_discount,6,1412,Some Mother's Son (1996),18,2,1.0,1.0
+2706,American Pie (1999),frequent,915,without_discount,7,1436,Falling in Love Again (1980),6,2,1.0,1.0
+2706,American Pie (1999),frequent,915,without_discount,8,2209,Young and Innocent (1937),8,2,1.0,1.0
+2706,American Pie (1999),frequent,915,without_discount,9,2317,"Alarmist, The (1997)",5,2,0.9999999999999998,0.9999999999999998
+2706,American Pie (1999),frequent,915,without_discount,10,3139,Tarzan the Fearless (1933),13,2,1.0,1.0
+2706,American Pie (1999),frequent,915,with_selected_discount,1,3366,Where Eagles Dare (1969),218,42,0.637390229238793,0.637390229238793
+2706,American Pie (1999),frequent,915,with_selected_discount,2,2989,For Your Eyes Only (1981),350,101,0.4697542825680959,0.4697542825680959
+2706,American Pie (1999),frequent,915,with_selected_discount,3,848,"Spitfire Grill, The (1996)",130,49,0.4470074365157212,0.4470074365157212
+2706,American Pie (1999),frequent,915,with_selected_discount,4,1923,There's Something About Mary (1998),1089,439,0.41128217480264917,0.41128217480264917
+2706,American Pie (1999),frequent,915,with_selected_discount,5,3635,"Spy Who Loved Me, The (1977)",387,98,0.4016497764563537,0.4016497764563537
+2706,American Pie (1999),frequent,915,with_selected_discount,6,3032,"Omega Man, The (1971)",169,40,0.40004472625316795,0.40004472625316795
+2706,American Pie (1999),frequent,915,with_selected_discount,7,741,Ghost in the Shell (Kokaku kidotai) (1995),251,79,0.38636388996652593,0.38636388996652593
+2706,American Pie (1999),frequent,915,with_selected_discount,8,3066,Tora! Tora! Tora! (1970),154,29,0.5230715575247618,0.3792268792054523
+2706,American Pie (1999),frequent,915,with_selected_discount,9,2596,SLC Punk! (1998),115,49,0.3522729308991234,0.3522729308991234
+2706,American Pie (1999),frequent,915,with_selected_discount,10,104,Happy Gilmore (1996),543,272,0.35072315060036124,0.35072315060036124
+1193,One Flew Over the Cuckoo's Nest (1975),frequent,1128,without_discount,1,860,"Maybe, Maybe Not (Bewegte Mann, Der) (1994)",9,3,1.0,1.0
+1193,One Flew Over the Cuckoo's Nest (1975),frequent,1128,without_discount,2,652,"301, 302 (1995)",9,2,1.0,1.0
+1193,One Flew Over the Cuckoo's Nest (1975),frequent,1128,without_discount,3,844,"Story of Xinghua, The (1993)",6,2,0.9999999999999998,0.9999999999999998
+1193,One Flew Over the Cuckoo's Nest (1975),frequent,1128,without_discount,4,1553,Late Bloomers (1996),2,2,1.0,1.0
+1193,One Flew Over the Cuckoo's Nest (1975),frequent,1128,without_discount,5,3443,Born American (1986),4,2,1.0,1.0
+1193,One Flew Over the Cuckoo's Nest (1975),frequent,1128,without_discount,6,1040,"Secret Agent, The (1996)",3,2,0.9999750731113476,0.9999750731113476
+1193,One Flew Over the Cuckoo's Nest (1975),frequent,1128,without_discount,7,3140,"Three Ages, The (1923)",7,2,0.9976171822328884,0.9976171822328884
+1193,One Flew Over the Cuckoo's Nest (1975),frequent,1128,without_discount,8,189,Reckless (1995),15,2,0.9915547320372042,0.9915547320372042
+1193,One Flew Over the Cuckoo's Nest (1975),frequent,1128,without_discount,9,1807,"Cool Dry Place, A (1998)",13,4,0.9745403925415524,0.9745403925415524
+1193,One Flew Over the Cuckoo's Nest (1975),frequent,1128,without_discount,10,962,They Made Me a Criminal (1939),9,4,0.9741376546280276,0.9741376546280276
+1193,One Flew Over the Cuckoo's Nest (1975),frequent,1128,with_selected_discount,1,1223,"Grand Day Out, A (1992)",371,123,0.6658323633026509,0.6658323633026509
+1193,One Flew Over the Cuckoo's Nest (1975),frequent,1128,with_selected_discount,2,858,"Godfather, The (1972)",1764,682,0.6641827233598808,0.6641827233598808
+1193,One Flew Over the Cuckoo's Nest (1975),frequent,1128,with_selected_discount,3,2726,"Killing, The (1956)",106,52,0.6621036005204037,0.6621036005204037
+1193,One Flew Over the Cuckoo's Nest (1975),frequent,1128,with_selected_discount,4,1221,"Godfather: Part II, The (1974)",1339,551,0.6601786682207526,0.6601786682207526
+1193,One Flew Over the Cuckoo's Nest (1975),frequent,1128,with_selected_discount,5,556,"War Room, The (1993)",115,51,0.656560467186266,0.656560467186266
+1193,One Flew Over the Cuckoo's Nest (1975),frequent,1128,with_selected_discount,6,1361,Paradise Lost: The Child Murders at Robin Hood Hills (1996),121,46,0.6560352879867848,0.6560352879867848
+1193,One Flew Over the Cuckoo's Nest (1975),frequent,1128,with_selected_discount,7,1262,"Great Escape, The (1963)",557,251,0.6548866580525959,0.6548866580525959
+1193,One Flew Over the Cuckoo's Nest (1975),frequent,1128,with_selected_discount,8,3429,Creature Comforts (1990),220,82,0.6533088186230381,0.6533088186230381
+1193,One Flew Over the Cuckoo's Nest (1975),frequent,1128,with_selected_discount,9,1178,Paths of Glory (1957),177,88,0.6532033487879291,0.6532033487879291
+1193,One Flew Over the Cuckoo's Nest (1975),frequent,1128,with_selected_discount,10,745,"Close Shave, A (1995)",527,168,0.6476091727481672,0.6476091727481672
+2858,American Beauty (1999),frequent,2240,without_discount,1,787,"Gate of Heavenly Peace, The (1995)",3,3,1.0,1.0
+2858,American Beauty (1999),frequent,2240,without_discount,2,1420,Message to Love: The Isle of Wight Festival (1996),5,3,0.9999999999999999,0.9999999999999999
+2858,American Beauty (1999),frequent,2240,without_discount,3,847,"Big Squeeze, The (1996)",4,2,0.9999999999999998,0.9999999999999998
+2858,American Beauty (1999),frequent,2240,without_discount,4,1384,"Substance of Fire, The (1996)",3,2,0.9999999999999998,0.9999999999999998
+2858,American Beauty (1999),frequent,2240,without_discount,5,2833,Lucie Aubrac (1997),4,2,1.0,1.0
+2858,American Beauty (1999),frequent,2240,without_discount,6,3293,Conceiving Ada (1997),2,2,1.0,1.0
+2858,American Beauty (1999),frequent,2240,without_discount,7,1039,Synthetic Pleasures (1995),3,2,0.9915094768867241,0.9915094768867241
+2858,American Beauty (1999),frequent,2240,without_discount,8,108,Catwalk (1995),4,2,0.9871060390194025,0.9871060390194025
+2858,American Beauty (1999),frequent,2240,without_discount,9,687,Country Life (1994),2,2,0.9604515745855446,0.9604515745855446
+2858,American Beauty (1999),frequent,2240,without_discount,10,2156,"Best Man, The (Il Testimone dello sposo) (1997)",6,2,0.960413848625052,0.960413848625052
+2858,American Beauty (1999),frequent,2240,with_selected_discount,1,50,"Usual Suspects, The (1995)",1393,867,0.6439847944767029,0.6439847944767029
+2858,American Beauty (1999),frequent,2240,with_selected_discount,2,326,To Live (Huozhe) (1994),54,34,0.7104825012287158,0.6039101260444084
+2858,American Beauty (1999),frequent,2240,with_selected_discount,3,3949,Requiem for a Dream (2000),240,172,0.5890967661319151,0.5890967661319151
+2858,American Beauty (1999),frequent,2240,with_selected_discount,4,745,"Close Shave, A (1995)",527,301,0.5523901346437172,0.5523901346437172
+2858,American Beauty (1999),frequent,2240,with_selected_discount,5,3897,Almost Famous (2000),802,518,0.5420400827874327,0.5420400827874327
+2858,American Beauty (1999),frequent,2240,with_selected_discount,6,2609,"King of Masks, The (Bian Lian) (1996)",57,38,0.5684767356615713,0.5400528988784927
+2858,American Beauty (1999),frequent,2240,with_selected_discount,7,318,"Shawshank Redemption, The (1994)",1774,1094,0.5320889784029547,0.5320889784029547
+2858,American Beauty (1999),frequent,2240,with_selected_discount,8,2329,American History X (1998),499,355,0.5307691491834413,0.5307691491834413
+2858,American Beauty (1999),frequent,2240,with_selected_discount,9,858,"Godfather, The (1972)",1764,935,0.5287684395475909,0.5287684395475909
+2858,American Beauty (1999),frequent,2240,with_selected_discount,10,1617,L.A. Confidential (1997),1826,1049,0.5274828332030222,0.5274828332030222
+136,From the Journals of Jean Seberg (1995),infrequent,2,without_discount,1,912,Casablanca (1942),1344,4,1.0,1.0
+136,From the Journals of Jean Seberg (1995),infrequent,2,without_discount,2,1079,"Fish Called Wanda, A (1988)",1084,3,1.0,1.0
+136,From the Journals of Jean Seberg (1995),infrequent,2,without_discount,3,1179,"Grifters, The (1990)",694,3,0.9999999999999999,0.9999999999999999
+136,From the Journals of Jean Seberg (1995),infrequent,2,without_discount,4,1358,Sling Blade (1996),935,3,1.0,1.0
+136,From the Journals of Jean Seberg (1995),infrequent,2,without_discount,5,206,Unzipped (1995),69,2,1.0,1.0
+136,From the Journals of Jean Seberg (1995),infrequent,2,without_discount,6,322,Swimming with Sharks (1995),175,2,1.0,1.0
+136,From the Journals of Jean Seberg (1995),infrequent,2,without_discount,7,621,My Favorite Season (1993),39,2,1.0,1.0
+136,From the Journals of Jean Seberg (1995),infrequent,2,without_discount,8,728,Cold Comfort Farm (1995),170,2,1.0,1.0
+136,From the Journals of Jean Seberg (1995),infrequent,2,without_discount,9,927,"Women, The (1939)",67,2,0.9999999999999998,0.9999999999999998
+136,From the Journals of Jean Seberg (1995),infrequent,2,without_discount,10,968,Night of the Living Dead (1968),567,2,1.0,1.0
+136,From the Journals of Jean Seberg (1995),infrequent,2,with_selected_discount,1,162,Crumb (1994),397,5,0.8591224253098858,0.10739030316373573
+136,From the Journals of Jean Seberg (1995),infrequent,2,with_selected_discount,2,912,Casablanca (1942),1344,4,1.0,0.1
+136,From the Journals of Jean Seberg (1995),infrequent,2,with_selected_discount,3,2677,Buena Vista Social Club (1999),184,4,0.9610560339786312,0.09610560339786312
+136,From the Journals of Jean Seberg (1995),infrequent,2,with_selected_discount,4,246,Hoop Dreams (1994),565,4,0.859390722215193,0.0859390722215193
+136,From the Journals of Jean Seberg (1995),infrequent,2,with_selected_discount,5,1264,Diva (1981),211,4,0.8056136588972602,0.08056136588972602
+136,From the Journals of Jean Seberg (1995),infrequent,2,with_selected_discount,6,2348,Sid and Nancy (1986),246,4,0.7851149443385066,0.07851149443385066
+136,From the Journals of Jean Seberg (1995),infrequent,2,with_selected_discount,7,314,"Secret of Roan Inish, The (1994)",239,4,0.7780287316650433,0.07780287316650433
+136,From the Journals of Jean Seberg (1995),infrequent,2,with_selected_discount,8,2174,Beetlejuice (1988),1208,4,0.7631076312888228,0.07631076312888227
+136,From the Journals of Jean Seberg (1995),infrequent,2,with_selected_discount,9,1079,"Fish Called Wanda, A (1988)",1084,3,1.0,0.075
+136,From the Journals of Jean Seberg (1995),infrequent,2,with_selected_discount,10,1179,"Grifters, The (1990)",694,3,0.9999999999999999,0.07499999999999998
+698,Delta of Venus (1994),infrequent,2,without_discount,1,785,Kingpin (1996),639,2,0.9999999999999998,0.9999999999999998
+698,Delta of Venus (1994),infrequent,2,without_discount,2,2599,Election (1999),1218,2,0.9999999999999998,0.9999999999999998
+698,Delta of Venus (1994),infrequent,2,without_discount,3,2718,Drop Dead Gorgeous (1999),306,2,0.9999999999999998,0.9999999999999998
+698,Delta of Venus (1994),infrequent,2,without_discount,4,2683,Austin Powers: The Spy Who Shagged Me (1999),1129,2,0.6094924985800994,0.6094924985800994
+698,Delta of Venus (1994),infrequent,2,without_discount,5,2707,Arlington Road (1999),504,2,0.6094924985800994,0.6094924985800994
+698,Delta of Venus (1994),infrequent,2,without_discount,6,2722,Deep Blue Sea (1999),490,2,0.6094924985800994,0.6094924985800994
+698,Delta of Venus (1994),infrequent,2,without_discount,7,3846,Easy Money (1983),110,2,0.6094924985800994,0.6094924985800994
+698,Delta of Venus (1994),infrequent,2,without_discount,8,2686,"Red Violin, The (Le Violon rouge) (1998)",474,2,0.39647159688354716,0.39647159688354716
+698,Delta of Venus (1994),infrequent,2,without_discount,9,3203,Dead Calm (1989),390,2,0.39647159688354716,0.39647159688354716
+698,Delta of Venus (1994),infrequent,2,without_discount,10,3384,"Taking of Pelham One Two Three, The (1974)",225,2,0.39647159688354716,0.39647159688354716
+698,Delta of Venus (1994),infrequent,2,with_selected_discount,1,785,Kingpin (1996),639,2,0.9999999999999998,0.04999999999999999
+698,Delta of Venus (1994),infrequent,2,with_selected_discount,2,2599,Election (1999),1218,2,0.9999999999999998,0.04999999999999999
+698,Delta of Venus (1994),infrequent,2,with_selected_discount,3,2718,Drop Dead Gorgeous (1999),306,2,0.9999999999999998,0.04999999999999999
+698,Delta of Venus (1994),infrequent,2,with_selected_discount,4,2683,Austin Powers: The Spy Who Shagged Me (1999),1129,2,0.6094924985800994,0.03047462492900497
+698,Delta of Venus (1994),infrequent,2,with_selected_discount,5,2707,Arlington Road (1999),504,2,0.6094924985800994,0.03047462492900497
+698,Delta of Venus (1994),infrequent,2,with_selected_discount,6,2722,Deep Blue Sea (1999),490,2,0.6094924985800994,0.03047462492900497
+698,Delta of Venus (1994),infrequent,2,with_selected_discount,7,3846,Easy Money (1983),110,2,0.6094924985800994,0.03047462492900497
+698,Delta of Venus (1994),infrequent,2,with_selected_discount,8,2686,"Red Violin, The (Le Violon rouge) (1998)",474,2,0.39647159688354716,0.019823579844177357
+698,Delta of Venus (1994),infrequent,2,with_selected_discount,9,3203,Dead Calm (1989),390,2,0.39647159688354716,0.019823579844177357
+698,Delta of Venus (1994),infrequent,2,with_selected_discount,10,3384,"Taking of Pelham One Two Three, The (1974)",225,2,0.39647159688354716,0.019823579844177357
+90,"Journey of August King, The (1995)",infrequent,3,without_discount,1,272,"Madness of King George, The (1994)",312,3,1.0,1.0
+90,"Journey of August King, The (1995)",infrequent,3,without_discount,2,475,In the Name of the Father (1993),241,3,1.0,1.0
+90,"Journey of August King, The (1995)",infrequent,3,without_discount,3,534,Shadowlands (1993),217,3,1.0,1.0
+90,"Journey of August King, The (1995)",infrequent,3,without_discount,4,802,Phenomenon (1996),346,3,1.0,1.0
+90,"Journey of August King, The (1995)",infrequent,3,without_discount,5,1196,Star Wars: Episode V - The Empire Strikes Back (1980),2397,3,1.0,1.0
+90,"Journey of August King, The (1995)",infrequent,3,without_discount,6,1711,Midnight in the Garden of Good and Evil (1997),504,3,1.0,1.0
+90,"Journey of August King, The (1995)",infrequent,3,without_discount,7,1804,"Newton Boys, The (1998)",95,3,1.0,1.0
+90,"Journey of August King, The (1995)",infrequent,3,without_discount,8,3035,Mister Roberts (1955),343,3,1.0,1.0
+90,"Journey of August King, The (1995)",infrequent,3,without_discount,9,3060,"Commitments, The (1991)",448,3,1.0,1.0
+90,"Journey of August King, The (1995)",infrequent,3,without_discount,10,39,Clueless (1995),1091,2,1.0,1.0
+90,"Journey of August King, The (1995)",infrequent,3,with_selected_discount,1,282,Nell (1994),167,4,0.9503867842039186,0.09503867842039186
+90,"Journey of August King, The (1995)",infrequent,3,with_selected_discount,2,272,"Madness of King George, The (1994)",312,3,1.0,0.075
+90,"Journey of August King, The (1995)",infrequent,3,with_selected_discount,3,475,In the Name of the Father (1993),241,3,1.0,0.075
+90,"Journey of August King, The (1995)",infrequent,3,with_selected_discount,4,534,Shadowlands (1993),217,3,1.0,0.075
+90,"Journey of August King, The (1995)",infrequent,3,with_selected_discount,5,802,Phenomenon (1996),346,3,1.0,0.075
+90,"Journey of August King, The (1995)",infrequent,3,with_selected_discount,6,1196,Star Wars: Episode V - The Empire Strikes Back (1980),2397,3,1.0,0.075
+90,"Journey of August King, The (1995)",infrequent,3,with_selected_discount,7,1711,Midnight in the Garden of Good and Evil (1997),504,3,1.0,0.075
+90,"Journey of August King, The (1995)",infrequent,3,with_selected_discount,8,1804,"Newton Boys, The (1998)",95,3,1.0,0.075
+90,"Journey of August King, The (1995)",infrequent,3,with_selected_discount,9,3035,Mister Roberts (1955),343,3,1.0,0.075
+90,"Journey of August King, The (1995)",infrequent,3,with_selected_discount,10,3060,"Commitments, The (1991)",448,3,1.0,0.075
+2127,"First Love, Last Rites (1997)",infrequent,3,without_discount,1,3874,"Couch in New York, A (1996)",22,3,1.0,1.0
+2127,"First Love, Last Rites (1997)",infrequent,3,without_discount,2,461,Go Fish (1994),68,2,1.0,1.0
+2127,"First Love, Last Rites (1997)",infrequent,3,without_discount,3,608,Fargo (1996),1984,2,0.9999999999999998,0.9999999999999998
+2127,"First Love, Last Rites (1997)",infrequent,3,without_discount,4,803,Walking and Talking (1996),45,2,1.0,1.0
+2127,"First Love, Last Rites (1997)",infrequent,3,without_discount,5,3050,Light It Up (1999),16,2,1.0,1.0
+2127,"First Love, Last Rites (1997)",infrequent,3,without_discount,6,3082,"World Is Not Enough, The (1999)",700,2,1.0,1.0
+2127,"First Love, Last Rites (1997)",infrequent,3,without_discount,7,3185,Snow Falling on Cedars (1999),308,2,1.0,1.0
+2127,"First Love, Last Rites (1997)",infrequent,3,without_discount,8,3186,"Girl, Interrupted (1999)",353,2,1.0,1.0
+2127,"First Love, Last Rites (1997)",infrequent,3,without_discount,9,3317,Wonder Boys (2000),385,2,1.0,1.0
+2127,"First Love, Last Rites (1997)",infrequent,3,without_discount,10,597,Pretty Woman (1990),820,2,0.9767303434729435,0.9767303434729435
+2127,"First Love, Last Rites (1997)",infrequent,3,with_selected_discount,1,25,Leaving Las Vegas (1995),772,4,0.8040581517622387,0.08040581517622387
+2127,"First Love, Last Rites (1997)",infrequent,3,with_selected_discount,2,2291,Edward Scissorhands (1990),1184,4,0.7868279288474066,0.07868279288474066
+2127,"First Love, Last Rites (1997)",infrequent,3,with_selected_discount,3,3874,"Couch in New York, A (1996)",22,3,1.0,0.075
+2127,"First Love, Last Rites (1997)",infrequent,3,with_selected_discount,4,509,"Piano, The (1993)",464,3,0.9457486096962413,0.0709311457272181
+2127,"First Love, Last Rites (1997)",infrequent,3,with_selected_discount,5,3298,Boiler Room (2000),464,3,0.8914332221641257,0.06685749166230943
+2127,"First Love, Last Rites (1997)",infrequent,3,with_selected_discount,6,3911,Best in Show (2000),514,3,0.8914332221641257,0.06685749166230943
+2127,"First Love, Last Rites (1997)",infrequent,3,with_selected_discount,7,1554,"Pillow Book, The (1995)",107,3,0.8848952808385948,0.06636714606289461
+2127,"First Love, Last Rites (1997)",infrequent,3,with_selected_discount,8,2598,Pushing Tin (1999),406,3,0.8848952808385948,0.06636714606289461
+2127,"First Love, Last Rites (1997)",infrequent,3,with_selected_discount,9,235,Ed Wood (1994),752,3,0.8446245166216687,0.06334683874662515
+2127,"First Love, Last Rites (1997)",infrequent,3,with_selected_discount,10,3129,Sweet and Lowdown (1999),234,3,0.8446245166216687,0.06334683874662515
+1174,Grosse Fatigue (1994),infrequent,4,without_discount,1,1171,Bob Roberts (1992),336,2,1.0,1.0
+1174,Grosse Fatigue (1994),infrequent,4,without_discount,2,1186,"Sex, Lies, and Videotape (1989)",447,2,1.0,1.0
+1174,Grosse Fatigue (1994),infrequent,4,without_discount,3,1264,Diva (1981),211,2,1.0,1.0
+1174,Grosse Fatigue (1994),infrequent,4,without_discount,4,1296,"Room with a View, A (1986)",458,2,1.0,1.0
+1174,Grosse Fatigue (1994),infrequent,4,without_discount,5,1617,L.A. Confidential (1997),1826,2,1.0,1.0
+1174,Grosse Fatigue (1994),infrequent,4,without_discount,6,2023,"Godfather: Part III, The (1990)",637,2,1.0,1.0
+1174,Grosse Fatigue (1994),infrequent,4,without_discount,7,2182,"Wrong Man, The (1956)",74,2,1.0,1.0
+1174,Grosse Fatigue (1994),infrequent,4,without_discount,8,3685,Prizzi's Honor (1985),440,2,1.0,1.0
+1174,Grosse Fatigue (1994),infrequent,4,without_discount,9,2791,Airplane! (1980),1398,2,0.9773262444490073,0.9773262444490073
+1174,Grosse Fatigue (1994),infrequent,4,without_discount,10,3676,Eraserhead (1977),161,2,0.9601537382121482,0.9601537382121482
+1174,Grosse Fatigue (1994),infrequent,4,with_selected_discount,1,50,"Usual Suspects, The (1995)",1393,3,0.70763253325299,0.05307243999397425
+1174,Grosse Fatigue (1994),infrequent,4,with_selected_discount,2,1171,Bob Roberts (1992),336,2,1.0,0.05
+1174,Grosse Fatigue (1994),infrequent,4,with_selected_discount,3,1186,"Sex, Lies, and Videotape (1989)",447,2,1.0,0.05
+1174,Grosse Fatigue (1994),infrequent,4,with_selected_discount,4,1264,Diva (1981),211,2,1.0,0.05
+1174,Grosse Fatigue (1994),infrequent,4,with_selected_discount,5,1296,"Room with a View, A (1986)",458,2,1.0,0.05
+1174,Grosse Fatigue (1994),infrequent,4,with_selected_discount,6,1617,L.A. Confidential (1997),1826,2,1.0,0.05
+1174,Grosse Fatigue (1994),infrequent,4,with_selected_discount,7,2023,"Godfather: Part III, The (1990)",637,2,1.0,0.05
+1174,Grosse Fatigue (1994),infrequent,4,with_selected_discount,8,2182,"Wrong Man, The (1956)",74,2,1.0,0.05
+1174,Grosse Fatigue (1994),infrequent,4,with_selected_discount,9,3685,Prizzi's Honor (1985),440,2,1.0,0.05
+1174,Grosse Fatigue (1994),infrequent,4,with_selected_discount,10,2791,Airplane! (1980),1398,2,0.9773262444490073,0.048866312222450366
+3056,Oxygen (1999),infrequent,4,without_discount,1,628,Primal Fear (1996),387,4,1.0,1.0
+3056,Oxygen (1999),infrequent,4,without_discount,2,1196,Star Wars: Episode V - The Empire Strikes Back (1980),2397,4,1.0,1.0
+3056,Oxygen (1999),infrequent,4,without_discount,3,11,"American President, The (1995)",825,3,1.0,1.0
+3056,Oxygen (1999),infrequent,4,without_discount,4,125,Flirting With Disaster (1996),245,3,1.0,1.0
+3056,Oxygen (1999),infrequent,4,without_discount,5,1408,"Last of the Mohicans, The (1992)",766,3,1.0,1.0
+3056,Oxygen (1999),infrequent,4,without_discount,6,1788,Men With Guns (1997),69,3,0.9999999999999998,0.9999999999999998
+3056,Oxygen (1999),infrequent,4,without_discount,7,3175,Galaxy Quest (1999),1397,3,1.0,1.0
+3056,Oxygen (1999),infrequent,4,without_discount,8,3852,"Tao of Steve, The (2000)",165,3,0.9999999999999998,0.9999999999999998
+3056,Oxygen (1999),infrequent,4,without_discount,9,6,Heat (1995),738,2,0.9999999999999998,0.9999999999999998
+3056,Oxygen (1999),infrequent,4,without_discount,10,34,Babe (1995),1416,2,1.0,1.0
+3056,Oxygen (1999),infrequent,4,with_selected_discount,1,592,Batman (1989),1171,5,0.8802871481982854,0.11003589352478567
+3056,Oxygen (1999),infrequent,4,with_selected_discount,2,3108,"Fisher King, The (1991)",782,5,0.8410913630687993,0.10513642038359991
+3056,Oxygen (1999),infrequent,4,with_selected_discount,3,628,Primal Fear (1996),387,4,1.0,0.1
+3056,Oxygen (1999),infrequent,4,with_selected_discount,4,1196,Star Wars: Episode V - The Empire Strikes Back (1980),2397,4,1.0,0.1
+3056,Oxygen (1999),infrequent,4,with_selected_discount,5,1090,Platoon (1986),909,4,0.9395569661603338,0.09395569661603338
+3056,Oxygen (1999),infrequent,4,with_selected_discount,6,3471,Close Encounters of the Third Kind (1977),1170,5,0.7248532019409666,0.09060665024262082
+3056,Oxygen (1999),infrequent,4,with_selected_discount,7,2571,"Matrix, The (1999)",2095,5,0.7227682279976219,0.09034602849970273
+3056,Oxygen (1999),infrequent,4,with_selected_discount,8,353,"Crow, The (1994)",589,4,0.8829469001054215,0.08829469001054216
+3056,Oxygen (1999),infrequent,4,with_selected_discount,9,1291,Indiana Jones and the Last Crusade (1989),1284,4,0.8802021532992467,0.08802021532992467
+3056,Oxygen (1999),infrequent,4,with_selected_discount,10,1673,Boogie Nights (1997),864,4,0.8778132402170912,0.08778132402170911
+1849,Prince Valiant (1997),infrequent,5,without_discount,1,3,Grumpier Old Men (1995),372,2,1.0,1.0
+1849,Prince Valiant (1997),infrequent,5,without_discount,2,107,Muppet Treasure Island (1996),206,2,1.0,1.0
+1849,Prince Valiant (1997),infrequent,5,without_discount,3,407,In the Mouth of Madness (1995),154,2,1.0,1.0
+1849,Prince Valiant (1997),infrequent,5,without_discount,4,688,Operation Dumbo Drop (1995),167,2,0.9999999999999998,0.9999999999999998
+1849,Prince Valiant (1997),infrequent,5,without_discount,5,785,Kingpin (1996),639,2,1.0,1.0
+1849,Prince Valiant (1997),infrequent,5,without_discount,6,786,Eraser (1996),367,2,0.9999999999999998,0.9999999999999998
+1849,Prince Valiant (1997),infrequent,5,without_discount,7,1388,Jaws 2 (1978),297,2,1.0,1.0
+1849,Prince Valiant (1997),infrequent,5,without_discount,8,1518,Breakdown (1997),287,2,1.0,1.0
+1849,Prince Valiant (1997),infrequent,5,without_discount,9,2174,Beetlejuice (1988),1208,2,1.0,1.0
+1849,Prince Valiant (1997),infrequent,5,without_discount,10,2375,"Money Pit, The (1986)",326,2,1.0,1.0
+1849,Prince Valiant (1997),infrequent,5,with_selected_discount,1,2641,Superman II (1980),699,4,0.9315407178836692,0.09315407178836692
+1849,Prince Valiant (1997),infrequent,5,with_selected_discount,2,2001,Lethal Weapon 2 (1989),812,4,0.9253805437570773,0.09253805437570774
+1849,Prince Valiant (1997),infrequent,5,with_selected_discount,3,2012,Back to the Future Part III (1990),949,4,0.8885865617214661,0.08885865617214661
+1849,Prince Valiant (1997),infrequent,5,with_selected_discount,4,1396,Sneakers (1992),872,4,0.8108995046768512,0.08108995046768512
+1849,Prince Valiant (1997),infrequent,5,with_selected_discount,5,1371,Star Trek: The Motion Picture (1979),631,5,0.637057076684677,0.07963213458558463
+1849,Prince Valiant (1997),infrequent,5,with_selected_discount,6,736,Twister (1996),876,3,0.9765706346261225,0.07324279759695919
+1849,Prince Valiant (1997),infrequent,5,with_selected_discount,7,1027,Robin Hood: Prince of Thieves (1991),267,3,0.9749612376614343,0.07312209282460758
+1849,Prince Valiant (1997),infrequent,5,with_selected_discount,8,1615,"Edge, The (1997)",176,3,0.9590287676536102,0.07192715757402077
+1849,Prince Valiant (1997),infrequent,5,with_selected_discount,9,292,Outbreak (1995),597,3,0.9580796005643427,0.0718559700423257
+1849,Prince Valiant (1997),infrequent,5,with_selected_discount,10,2294,Antz (1998),530,3,0.9580796005643427,0.0718559700423257
+2773,Alice and Martin (Alice et Martin) (1998),infrequent,6,without_discount,1,164,Devil in a Blue Dress (1995),295,3,1.0,1.0
+2773,Alice and Martin (Alice et Martin) (1998),infrequent,6,without_discount,2,44,Mortal Kombat (1995),258,2,0.9999999999999999,0.9999999999999999
+2773,Alice and Martin (Alice et Martin) (1998),infrequent,6,without_discount,3,154,Belle de jour (1967),141,2,1.0,1.0
+2773,Alice and Martin (Alice et Martin) (1998),infrequent,6,without_discount,4,268,Little Odessa (1994),41,2,1.0,1.0
+2773,Alice and Martin (Alice et Martin) (1998),infrequent,6,without_discount,5,345,"Adventures of Priscilla, Queen of the Desert, The (1994)",369,2,0.9999999999999998,0.9999999999999998
+2773,Alice and Martin (Alice et Martin) (1998),infrequent,6,without_discount,6,371,"Paper, The (1994)",181,2,1.0,1.0
+2773,Alice and Martin (Alice et Martin) (1998),infrequent,6,without_discount,7,924,2001: A Space Odyssey (1968),1341,2,1.0,1.0
+2773,Alice and Martin (Alice et Martin) (1998),infrequent,6,without_discount,8,948,Giant (1956),107,2,1.0,1.0
+2773,Alice and Martin (Alice et Martin) (1998),infrequent,6,without_discount,9,1057,Everyone Says I Love You (1996),233,2,1.0,1.0
+2773,Alice and Martin (Alice et Martin) (1998),infrequent,6,without_discount,10,1120,"People vs. Larry Flynt, The (1996)",365,2,0.9999999999999998,0.9999999999999998
+2773,Alice and Martin (Alice et Martin) (1998),infrequent,6,with_selected_discount,1,3176,"Talented Mr. Ripley, The (1999)",1046,6,0.7419126047661901,0.11128689071492852
+2773,Alice and Martin (Alice et Martin) (1998),infrequent,6,with_selected_discount,2,3125,"End of the Affair, The (1999)",157,4,0.9194098700797022,0.09194098700797022
+2773,Alice and Martin (Alice et Martin) (1998),infrequent,6,with_selected_discount,3,3357,East-West (Est-ouest) (1999),80,4,0.9057735230791047,0.09057735230791047
+2773,Alice and Martin (Alice et Martin) (1998),infrequent,6,with_selected_discount,4,1683,"Wings of the Dove, The (1997)",179,4,0.8801836436295332,0.08801836436295332
+2773,Alice and Martin (Alice et Martin) (1998),infrequent,6,with_selected_discount,5,1734,My Life in Pink (Ma vie en rose) (1997),157,4,0.8793012936977741,0.08793012936977741
+2773,Alice and Martin (Alice et Martin) (1998),infrequent,6,with_selected_discount,6,1041,Secrets & Lies (1996),378,4,0.8741666248848723,0.08741666248848723
+2773,Alice and Martin (Alice et Martin) (1998),infrequent,6,with_selected_discount,7,2858,American Beauty (1999),2768,7,0.4549459509970606,0.0796155414244856
+2773,Alice and Martin (Alice et Martin) (1998),infrequent,6,with_selected_discount,8,164,Devil in a Blue Dress (1995),295,3,1.0,0.075
+2773,Alice and Martin (Alice et Martin) (1998),infrequent,6,with_selected_discount,9,2391,"Simple Plan, A (1998)",584,3,0.9751003647365433,0.07313252735524074
+2773,Alice and Martin (Alice et Martin) (1998),infrequent,6,with_selected_discount,10,3831,Saving Grace (2000),148,3,0.9715446598886146,0.0728658494916461
+2304,Love Is the Devil (1998),infrequent,7,without_discount,1,527,Schindler's List (1993),1831,4,1.0,1.0
+2304,Love Is the Devil (1998),infrequent,7,without_discount,2,2171,"Next Stop, Wonderland (1998)",156,4,1.0,1.0
+2304,Love Is the Devil (1998),infrequent,7,without_discount,3,318,"Shawshank Redemption, The (1994)",1774,3,1.0,1.0
+2304,Love Is the Devil (1998),infrequent,7,without_discount,4,388,Boys Life (1995),79,3,1.0,1.0
+2304,Love Is the Devil (1998),infrequent,7,without_discount,5,1256,Duck Soup (1933),474,3,1.0,1.0
+2304,Love Is the Devil (1998),infrequent,7,without_discount,6,2250,Men Don't Leave (1990),50,3,0.9999999999999999,0.9999999999999999
+2304,Love Is the Devil (1998),infrequent,7,without_discount,7,3604,Gypsy (1962),91,3,1.0,1.0
+2304,Love Is the Devil (1998),infrequent,7,without_discount,8,77,Nico Icon (1995),31,2,1.0,1.0
+2304,Love Is the Devil (1998),infrequent,7,without_discount,9,273,Mary Shelley's Frankenstein (1994),200,2,1.0,1.0
+2304,Love Is the Devil (1998),infrequent,7,without_discount,10,364,"Lion King, The (1994)",914,2,1.0,1.0
+2304,Love Is the Devil (1998),infrequent,7,with_selected_discount,1,527,Schindler's List (1993),1831,4,1.0,0.1
+2304,Love Is the Devil (1998),infrequent,7,with_selected_discount,2,2171,"Next Stop, Wonderland (1998)",156,4,1.0,0.1
+2304,Love Is the Devil (1998),infrequent,7,with_selected_discount,3,1097,E.T. the Extra-Terrestrial (1982),1830,4,0.9029010026523839,0.0902901002652384
+2304,Love Is the Devil (1998),infrequent,7,with_selected_discount,4,2442,Hilary and Jackie (1998),124,4,0.8191915008173403,0.08191915008173403
+2304,Love Is the Devil (1998),infrequent,7,with_selected_discount,5,296,Pulp Fiction (1994),1755,5,0.6512881993277577,0.08141102491596972
+2304,Love Is the Devil (1998),infrequent,7,with_selected_discount,6,2858,American Beauty (1999),2768,5,0.6450877227569682,0.08063596534462103
+2304,Love Is the Devil (1998),infrequent,7,with_selected_discount,7,318,"Shawshank Redemption, The (1994)",1774,3,1.0,0.075
+2304,Love Is the Devil (1998),infrequent,7,with_selected_discount,8,388,Boys Life (1995),79,3,1.0,0.075
+2304,Love Is the Devil (1998),infrequent,7,with_selected_discount,9,1256,Duck Soup (1933),474,3,1.0,0.075
+2304,Love Is the Devil (1998),infrequent,7,with_selected_discount,10,2250,Men Don't Leave (1990),50,3,0.9999999999999999,0.07499999999999998
+1501,Keys to Tulsa (1997),infrequent,8,without_discount,1,459,"Getaway, The (1994)",115,4,1.0,1.0
+1501,Keys to Tulsa (1997),infrequent,8,without_discount,2,3697,Predator 2 (1990),496,4,1.0,1.0
+1501,Keys to Tulsa (1997),infrequent,8,without_discount,3,168,First Knight (1995),284,3,1.0,1.0
+1501,Keys to Tulsa (1997),infrequent,8,without_discount,4,329,Star Trek: Generations (1994),797,3,1.0,1.0
+1501,Keys to Tulsa (1997),infrequent,8,without_discount,5,387,"Low Down Dirty Shame, A (1994)",80,3,1.0,1.0
+1501,Keys to Tulsa (1997),infrequent,8,without_discount,6,564,Chasers (1994),35,3,1.0,1.0
+1501,Keys to Tulsa (1997),infrequent,8,without_discount,7,731,Heaven's Prisoners (1996),41,3,1.0,1.0
+1501,Keys to Tulsa (1997),infrequent,8,without_discount,8,1342,Candyman (1992),212,3,0.9999999999999999,0.9999999999999999
+1501,Keys to Tulsa (1997),infrequent,8,without_discount,9,1488,"Devil's Own, The (1997)",220,3,1.0,1.0
+1501,Keys to Tulsa (1997),infrequent,8,without_discount,10,1779,Sphere (1998),435,3,1.0,1.0
+1501,Keys to Tulsa (1997),infrequent,8,with_selected_discount,1,3430,Death Wish (1974),176,6,0.8727813468097194,0.1309172020214579
+1501,Keys to Tulsa (1997),infrequent,8,with_selected_discount,2,2422,"Karate Kid III, The (1989)",245,6,0.8625507055043551,0.12938260582565325
+1501,Keys to Tulsa (1997),infrequent,8,with_selected_discount,3,849,Escape from L.A. (1996),403,6,0.8536068208886407,0.1280410231332961
+1501,Keys to Tulsa (1997),infrequent,8,with_selected_discount,4,1580,Men in Black (1997),2010,6,0.8370230610412454,0.12555345915618682
+1501,Keys to Tulsa (1997),infrequent,8,with_selected_discount,5,2002,Lethal Weapon 3 (1992),626,7,0.6974161535126823,0.1220478268647194
+1501,Keys to Tulsa (1997),infrequent,8,with_selected_discount,6,3489,Hook (1991),593,6,0.7970868681572094,0.11956303022358142
+1501,Keys to Tulsa (1997),infrequent,8,with_selected_discount,7,2890,Three Kings (1999),807,6,0.7923053429350162,0.11884580144025243
+1501,Keys to Tulsa (1997),infrequent,8,with_selected_discount,8,2369,Desperately Seeking Susan (1985),673,6,0.7727746913118735,0.11591620369678102
+1501,Keys to Tulsa (1997),infrequent,8,with_selected_discount,9,2450,Howard the Duck (1986),348,5,0.9264353311551176,0.1158044163943897
+1501,Keys to Tulsa (1997),infrequent,8,with_selected_discount,10,2144,Sixteen Candles (1984),557,5,0.8996811790687409,0.11246014738359263

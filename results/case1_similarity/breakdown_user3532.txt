@@ -1,0 +1,36 @@
+Target user 3532: full training mean = 3.7766
+
+[Raw cosine rank 1] neighbor 1131: n_co=6, full means u=3.7766 v=4.7805, co-rated means u=4.6667 v=4.6667
+    Raw cosine=1.0000, Mean-centered cosine=0.2475, Pearson=1.0000
+    item: (r_u, r_v) | 296: (5, 5); 527: (5, 5); 1188: (4, 4); 1213: (4, 4); 2028: (5, 5); 2858: (5, 5)
+[Raw cosine rank 2] neighbor 5165: n_co=6, full means u=3.7766 v=4.5135, co-rated means u=5.0000 v=5.0000
+    Raw cosine=1.0000, Mean-centered cosine=1.0000, Pearson=nan
+    item: (r_u, r_v) | 527: (5, 5); 593: (5, 5); 2028: (5, 5); 2396: (5, 5); 2762: (5, 5); 2858: (5, 5)
+[Raw cosine rank 3] neighbor 3810: n_co=5, full means u=3.7766 v=4.4600, co-rated means u=4.8000 v=4.8000
+    Raw cosine=1.0000, Mean-centered cosine=0.8806, Pearson=1.0000
+    item: (r_u, r_v) | 457: (4, 4); 527: (5, 5); 593: (5, 5); 2028: (5, 5); 2858: (5, 5)
+
+[Mean-centered cosine rank 1] neighbor 5165: n_co=6, full means u=3.7766 v=4.5135, co-rated means u=5.0000 v=5.0000
+    Raw cosine=1.0000, Mean-centered cosine=1.0000, Pearson=nan
+    item: (r_u, r_v) | 527: (5, 5); 593: (5, 5); 2028: (5, 5); 2396: (5, 5); 2762: (5, 5); 2858: (5, 5)
+[Mean-centered cosine rank 2] neighbor 2332: n_co=4, full means u=3.7766 v=4.0526, co-rated means u=5.0000 v=5.0000
+    Raw cosine=1.0000, Mean-centered cosine=1.0000, Pearson=nan
+    item: (r_u, r_v) | 527: (5, 5); 593: (5, 5); 1183: (5, 5); 2396: (5, 5)
+[Mean-centered cosine rank 3] neighbor 2554: n_co=4, full means u=3.7766 v=4.1379, co-rated means u=5.0000 v=5.0000
+    Raw cosine=1.0000, Mean-centered cosine=1.0000, Pearson=nan
+    item: (r_u, r_v) | 527: (5, 5); 2396: (5, 5); 2858: (5, 5); 3147: (5, 5)
+
+[Pearson rank 1] neighbor 1131: n_co=6, full means u=3.7766 v=4.7805, co-rated means u=4.6667 v=4.6667
+    Raw cosine=1.0000, Mean-centered cosine=0.2475, Pearson=1.0000
+    item: (r_u, r_v) | 296: (5, 5); 527: (5, 5); 1188: (4, 4); 1213: (4, 4); 2028: (5, 5); 2858: (5, 5)
+[Pearson rank 2] neighbor 311: n_co=5, full means u=3.7766 v=4.1111, co-rated means u=4.8000 v=3.8000
+    Raw cosine=0.9998, Mean-centered cosine=-0.2845, Pearson=1.0000
+    item: (r_u, r_v) | 296: (5, 4); 457: (4, 3); 527: (5, 4); 1721: (5, 4); 2762: (5, 4)
+[Pearson rank 3] neighbor 554: n_co=5, full means u=3.7766 v=3.4706, co-rated means u=4.2000 v=4.8000
+    Raw cosine=0.9608, Mean-centered cosine=0.5235, Pearson=1.0000
+    item: (r_u, r_v) | 593: (5, 5); 2396: (5, 5); 2712: (1, 4); 2762: (5, 5); 2858: (5, 5)
+
+Top-10 neighbor ranking per method:
+  Raw cosine: [1131, 5165, 3810, 86, 348, 471, 502, 1536, 2249, 2332]
+  Mean-centered cosine: [5165, 2332, 2554, 2983, 370, 459, 492, 522, 680, 1143]
+  Pearson: [1131, 311, 554, 1338, 2154, 3105, 3330, 3810, 4127, 64]
